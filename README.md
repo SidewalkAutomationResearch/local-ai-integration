@@ -7,6 +7,8 @@
 
 Unified interface for local AI operations using Ollama models. Designed for offline research analysis, corpus processing, and academic work requiring local AI capabilities.
 
+> **🔬 Companion Tool**: For research corpus building and management, see [Research Corpus Builder Module](https://github.com/SidewalkAutomationResearch/research-corpus-builder) - complete toolkit for building, expanding, and managing research corpora.
+
 ## Features
 
 - **Multi-Model Support**: Qwen, Llama, DeepSeek, and other Ollama models
@@ -17,6 +19,19 @@ Unified interface for local AI operations using Ollama models. Designed for offl
 - **Self-Contained**: No external dependencies beyond Ollama
 
 ## Quick Start
+
+### 📦 Download Self-Contained Package
+
+**Option 1: Direct ZIP Download**
+- [Download Latest Release (ZIP)](https://github.com/SidewalkAutomationResearch/local-ai-integration/archive/refs/heads/main.zip) - Complete self-contained folder
+- Extract anywhere and use immediately
+- No installation required beyond Python dependencies
+
+**Option 2: Git Clone**
+```bash
+git clone https://github.com/SidewalkAutomationResearch/local-ai-integration.git
+cd local-ai-integration
+```
 
 ### Prerequisites
 
