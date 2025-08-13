@@ -1,0 +1,28 @@
+# Local AI Integration Module Requirements
+# Core dependencies for local AI operations with Ollama
+
+# Core Python libraries (usually included)
+subprocess32>=3.5.4; python_version < "3.3"
+
+# Configuration and logging
+pathlib2>=2.3.7; python_version < "3.4"
+typing-extensions>=4.0.0
+
+# Optional: Enhanced JSON processing
+json5>=0.9.0
+
+# Optional: Data processing for corpus analysis
+requests>=2.31.0
+sqlite3-utils>=3.34
+
+# Optional: Research corpus integration
+pdfplumber>=0.11.0
+pypdf>=3.0.0
+
+# Development dependencies
+pytest>=7.0.0
+black>=23.0.0
+flake8>=6.0.0
+
+# Note: This module requires Ollama to be installed separately
+# Install Ollama: curl -fsSL https://ollama.ai/install.sh | sh
